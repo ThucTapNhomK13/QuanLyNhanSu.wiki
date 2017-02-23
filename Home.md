@@ -8,9 +8,10 @@
 </ul>
 
 ##1. Xây dựng cơ sở dữ liệu
-Cơ sở dữ liệu gồm các bảng:
+- Dữ liệu được xây dựng trên SQL Server 2014
+- Lược đồ quan hệ:
+
 ###a Nhân viên
-####Gồm có các thông tin cơ bản về nhân viên 
 - 
 -
 -
