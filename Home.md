@@ -7,7 +7,8 @@
 <li> Kiểm thử phần mềm </li>
 </ul>
 
-##1. xây dựng cơ sở dữ liệu
+##1. Xây dựng cơ sở dữ liệu
+
 
 ##2. Thiết kế giao diện phần mềm
 
