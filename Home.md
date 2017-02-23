@@ -8,8 +8,20 @@
 </ul>
 
 ##1. Xây dựng cơ sở dữ liệu
-
-
+Cơ sở dữ liệu gồm các bảng:
+###a Nhân viên
+####Gồm có các thông tin cơ bản về nhân viên 
+- 
+-
+-
+-
+-
+-
+-
+###b Phòng ban
+###c Chức vụ
+###d Trình độ học vấn
+###e Lương
 ##2. Thiết kế giao diện phần mềm
 
 ##3. Xây dựng các chức năng
